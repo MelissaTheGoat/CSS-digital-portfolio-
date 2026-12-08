@@ -9,23 +9,27 @@
 @import url("footer.css");
 
 /*/////////////////////////////////////
-//                                   //
+//              Variables            //
 /////////////////////////////////////*/
 
 :root
 {
-    --primary-color: #3FF6E6;
-    --secondary-color: #ffffff;
-    --background-color: #0B0E14;
-    --text-color: #000000;
-    --acent-color: #ffffff;
+    --color-primary: #3FF6E6;
+    --color-secondary: #192333;
+    --color-background: #0B0E14;
+    --color-text: #F1F5F9;
+    --color-accent: #C4A7FF;
 
     --space-small: 0.5rem;
     --space-medium: 1rem;
     --space-large: 2rem;
+
+    --font-heading: Verdana;
+    --font-body: Verdana;
+    --font-code: Verdana;
 }
 
-.Project-Card__Title
-{
-    color: var(--Primary-Color);
-}
+/*/////////////////////////////////////
+//                                   //
+/////////////////////////////////////*/
+
