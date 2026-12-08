@@ -1,0 +1,31 @@
+/*/////////////////////////////////////
+//               Imports             //
+/////////////////////////////////////*/
+/*We import other css files here so we only need link to one css file*/
+@import url("index.css");
+@import url("projects.css");
+@import url("skills.css");
+@import url("navbar.css");
+@import url("footer.css");
+
+/*/////////////////////////////////////
+//                                   //
+/////////////////////////////////////*/
+
+:root
+{
+    --primary-color: #3FF6E6;
+    --secondary-color: #ffffff;
+    --background-color: #0B0E14;
+    --text-color: #000000;
+    --acent-color: #ffffff;
+
+    --space-small: 0.5rem;
+    --space-medium: 1rem;
+    --space-large: 2rem;
+}
+
+.Project-Card__Title
+{
+    color: var(--Primary-Color);
+}
