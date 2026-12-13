@@ -29,3 +29,13 @@
   line-height: 1.4;
   color: var(--color-text);
 }
+/* Layout för större skärmar (Desktop) */
+@media (min-width: 48rem) {
+  .team__container {
+    flex-direction: row;
+  }
+
+  .team__card {
+    flex: 1;
+  }
+}
