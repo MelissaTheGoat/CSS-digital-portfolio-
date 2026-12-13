@@ -1,0 +1,41 @@
+/* Container för team-korten (Mobile First) */
+.team__container {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-large);
+}
+/* Kortstil för varje medlem */
+.team__card {
+  background-color: var(--color-secondary);
+  border: 1px solid var(--color-accent);
+  border-radius: 8px;
+  padding: var(--space-medium);
+}
+/* Textstil för namn, roll och beskrivning */
+.team__name {
+  font-size: 1.4rem;
+  margin-bottom: var(--space-small);
+  color: var(--color-text);
+}
+
+.team__role {
+  font-weight: bold;
+  color: var(--color-primary);
+  margin-bottom: var(--space-small);
+}
+
+.team__bio {
+  font-size: 0.95rem;
+  line-height: 1.4;
+  color: var(--color-text);
+}
+/* Layout för större skärmar (Desktop) */
+@media (min-width: 48rem) {
+  .team__container {
+    flex-direction: row;
+  }
+
+  .team__card {
+    flex: 1;
+  }
+}
