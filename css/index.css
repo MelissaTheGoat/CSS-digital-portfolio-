@@ -24,7 +24,8 @@
   margin-bottom: var(--space-small);
 }
 
-
-
-
-
+.team__bio {
+  font-size: 0.95rem;
+  line-height: 1.4;
+  color: var(--color-text);
+}
