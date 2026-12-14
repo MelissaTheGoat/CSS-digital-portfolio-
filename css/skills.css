@@ -6,7 +6,7 @@
   color: var(--color-primary);
 }
 body {
-  
+  /*Moved the body styling to style.css*/ 
 }
 
 .skill-card__title {
