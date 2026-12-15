@@ -20,7 +20,8 @@ body {
   display: grid;
   grid-template-columns: repeat(3, 1fr);
   gap: var(--space-medium);
-  margin-top: 175px;
+  /*margin-top: 175px; Ändrade till det nedan*/
+  margin-top: var(--space-massive);
 }
 .skill-card:hover {
   transform: translateY(-10px);
