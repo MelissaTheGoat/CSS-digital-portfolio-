@@ -11,6 +11,10 @@
   border-radius: 8px;
   padding: var(--space-medium);
 }
+.team__card:hover {
+  transform: translateY(-10px);
+  transition: transform 0.3s ease;
+}
 /* Textstil för namn, roll och beskrivning */
 .team__name {
   font-size: 1.4rem;

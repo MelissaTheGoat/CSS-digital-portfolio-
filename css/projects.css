@@ -35,6 +35,11 @@
     border-radius: 8px;
 }
 
+.project-card:hover {
+  transform: translateY(-10px);
+  transition: transform 0.3s ease;
+}
+
 /* Projektnamn */
 .project-card__title {
     margin-bottom: var(--space-small);
