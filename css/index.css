@@ -1,45 +1,68 @@
+/* ========================================
+   Startsida
+   ======================================== */
+
 /* Container för team-korten (Mobile First) */
 .team__container {
-  display: flex;
-  flex-direction: column;
-  gap: var(--space-large);
+    display: flex;
+    flex-direction: column;
+    gap: var(--space-large);
 }
+
+
+/* ========================================
+   Teamkort
+   ======================================== */
+
 /* Kortstil för varje medlem */
 .team__card {
-  background-color: var(--color-secondary);
-  border: 1px solid var(--color-accent);
-  border-radius: 8px;
-  padding: var(--space-medium);
+    padding: var(--space-medium);
+
+    background-color: var(--color-secondary);
+    border: 1px solid var(--color-accent);
+    border-radius: 8px;
+
+    transition: transform 0.3s ease;
 }
+
+/* Vertikal förflyttning vid hovring */
 .team__card:hover {
-  transform: translateY(-10px);
-  transition: transform 0.3s ease;
+    transform: translateY(-10px);
 }
+
 /* Textstil för namn, roll och beskrivning */
 .team__name {
-  font-size: 1.4rem;
-  margin-bottom: var(--space-small);
-  color: var(--color-text);
+    margin-bottom: var(--space-small);
+
+    font-size: 1.4rem;
+    color: var(--color-text);
 }
 
 .team__role {
-  font-weight: bold;
-  color: var(--color-primary);
-  margin-bottom: var(--space-small);
+    margin-bottom: var(--space-small);
+
+    font-weight: bold;
+    color: var(--color-primary);
 }
 
 .team__bio {
-  font-size: 0.95rem;
-  line-height: 1.4;
-  color: var(--color-text);
+    font-size: 0.95rem;
+    line-height: 1.4;
+    color: var(--color-text);
 }
+
+
+/* ========================================
+   Responsiv layout
+   ======================================== */
+
 /* Layout för större skärmar (Desktop) */
 @media (min-width: 48rem) {
-  .team__container {
-    flex-direction: row;
-  }
+    .team__container {
+        flex-direction: row;
+    }
 
-  .team__card {
-    flex: 1;
-  }
+    .team__card {
+        flex: 1;
+    }
 }
