@@ -9,7 +9,9 @@
     gap: var(--space-large);
 }
 
-
+.team__tile{
+  color: var(--color-primary);
+}
 /* ========================================
    Teamkort
    ======================================== */
@@ -35,14 +37,14 @@
     margin-bottom: var(--space-small);
 
     font-size: 1.4rem;
-    color: var(--color-text);
+    color: var(--color-primary);
 }
 
 .team__role {
     margin-bottom: var(--space-small);
 
     font-weight: bold;
-    color: var(--color-primary);
+    color: var(--color-text);
 }
 
 .team__bio {
