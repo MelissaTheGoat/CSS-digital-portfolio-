@@ -4,23 +4,22 @@
 
 /* Gemensam rubrik för projektsektionerna */
 .projects__title {
-    margin-bottom: var(--space-medium);
+  margin-bottom: var(--space-medium);
 
-    font-family: var(--font-heading);
-    font-size: 2rem;
-    text-align: left;
-    color: var(--color-primary);
+  font-family: var(--font-heading);
+  font-size: 2rem;
+  text-align: left;
+  color: var(--color-text);
 }
 
 /* Responsiv samling av projektkort */
 .projects__collection {
-    display: grid;
-    grid-template-columns: 1fr;
-    gap: var(--space-medium);
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: var(--space-medium);
 
-    margin-top: var(--space-medium);
+  margin-top: var(--space-medium);
 }
-
 
 /* ========================================
    Projektkort
@@ -28,40 +27,39 @@
 
 /* Grundutseende för projektkort */
 .project-card {
-    padding: var(--space-medium);
+  padding: var(--space-medium);
 
-    background-color: var(--color-secondary);
-    border: 2px solid var(--color-text);
-    border-radius: 8px;
+  background-color: var(--color-secondary);
+  border: 2px solid var(--color-text);
+  border-radius: 8px;
 
-    transition: transform 0.3s ease;
+  transition: transform 0.3s ease;
 }
 
 .project-card:hover {
-    transform: translateY(-10px);
+  transform: translateY(-10px);
 }
 
 /* Projektnamn */
 .project-card__title {
-    margin-bottom: var(--space-small);
+  margin-bottom: var(--space-small);
 
-    font-family: var(--font-heading);
-    font-size: 1.5rem;
-    color: var(--color-primary);
+  font-family: var(--font-heading);
+  font-size: 1.5rem;
+  color: var(--color-primary);
 }
 
 /* Projektbeskrivning */
 .project-card__description {
-    margin-bottom: var(--space-small);
+  margin-bottom: var(--space-small);
 
-    line-height: 1.5;
+  line-height: 1.5;
 }
 
 /* Accentfärg för utvalda projekt */
 .project-card--featured {
-    border-color: var(--color-accent);
+  border-color: var(--color-accent);
 }
-
 
 /* ========================================
    Responsiv layout
@@ -69,14 +67,14 @@
 
 /* Surfplatta – två projektkort per rad */
 @media (min-width: 40rem) {
-    .projects__collection {
-        grid-template-columns: repeat(2, 1fr);
-    }
+  .projects__collection {
+    grid-template-columns: repeat(2, 1fr);
+  }
 }
 
 /* Desktop – tre projektkort per rad */
 @media (min-width: 60rem) {
-    .projects__collection {
-        grid-template-columns: repeat(3, 1fr);
-    }
+  .projects__collection {
+    grid-template-columns: repeat(3, 1fr);
+  }
 }
