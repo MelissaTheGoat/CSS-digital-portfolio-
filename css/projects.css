@@ -33,11 +33,12 @@
     background-color: var(--color-secondary);
     border: 2px solid var(--color-text);
     border-radius: 8px;
+
+    transition: transform 0.3s ease;
 }
 
 .project-card:hover {
   transform: translateY(-10px);
-  transition: transform 0.3s ease;
 }
 
 /* Projektnamn */
