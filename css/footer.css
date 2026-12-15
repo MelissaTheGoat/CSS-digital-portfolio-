@@ -1,21 +1,33 @@
+/* ========================================
+   Sidfot
+   ======================================== */
+
+/* Avstånd och avgränsning mellan sidinnehåll och sidfot */
 .footer {
-    border-top: 1px solid var(--color-secondary);   
+    margin-top: var(--space-very-large);
+
+    border-top: 1px solid var(--color-secondary);
 }
+
+/* Centrerat innehåll med vertikalt avstånd */
 .footer__container {
-    width: 65%;
+    padding-block: var(--space-small);
 
     text-align: center;
-
-    gap: var(--space-large);
-    padding: var(--space-small);
-    margin: 0 auto;
 }
 
+
+/* ========================================
+   Kontaktlänkar
+   ======================================== */
+
+/* Gemensam textfärg för vanliga och besökta länkar */
 .footer__link,
 .footer__link:visited {
-  color: #ffffff;
+    color: var(--color-text);
 }
 
+/* Färgförändring när muspekaren befinner sig över länken */
 .footer__link:hover {
-  color: #d1d5db;
+    color: var(--color-primary);
 }

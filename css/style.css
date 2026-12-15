@@ -1,51 +1,96 @@
-/*/////////////////////////////////////
-//               Imports             //
-/////////////////////////////////////*/
-/*We import other css files here so we only need link to one css file*/
+/* ========================================
+   Importer
+   ======================================== */
+
+/* Sidspecifika stilmallar */
 @import url("index.css");
 @import url("projects.css");
 @import url("skills.css");
+
+/* Gemensamma komponenter */
 @import url("navbar.css");
 @import url("footer.css");
 
-/*/////////////////////////////////////
-//              Variables            //
-/////////////////////////////////////*/
 
-:root
-{
+/* ========================================
+   Globala variabler
+   ======================================== */
+
+:root {
+    /* Färgpalett */
     --color-primary: #3FF6E6;
     --color-secondary: #192333;
     --color-background: #0B0E14;
     --color-text: #F1F5F9;
     --color-accent: #C4A7FF;
 
+    /* Avstånd */
     --space-small: 0.5rem;
     --space-medium: 1rem;
     --space-large: 2rem;
+    --space-very-large: 4rem;
+    --space-massive: 8rem;
 
-    --font-heading: Verdana;
-    --font-body: Verdana;
-    --font-code: Verdana;
+    /* Typografi */
+    --font-heading: Verdana, sans-serif;
+    --font-body: Verdana, sans-serif;
+    --font-code: Verdana, sans-serif;
+
+    /* Horisontellt sidavstånd */
+    --page-padding: var(--space-medium);
 }
 
-/*/////////////////////////////////////
-//                                   //
-/////////////////////////////////////*/
 
+/* ========================================
+   Global sidlayout
+   ======================================== */
+
+/* Vertikal sidlayout med minst en hel skärmhöjd */
 body {
-  min-height: 100vh;
-  display: flex;
-  flex-direction: column;
+    display: flex;
+    flex-direction: column;
 
-  background-color: var(--color-background);
-  color: var(--color-text);
+    min-height: 100vh;
+    margin: 0;
 
-  margin: 0;
+    color: var(--color-text);
+    background-color: var(--color-background);
+
+    font-family: var(--font-body);
 }
 
+/* Huvudinnehållet fyller tillgängligt utrymme ovanför sidfoten */
 main {
-  flex: 1;
+    flex: 1;
+}
 
-  padding-inline: var(--space-medium);
+/* Gemensam horisontell justering av sidans innehåll */
+.navbar__menu,
+main,
+.footer__container {
+    padding-inline: var(--page-padding);
+}
+
+/* Gemensamt vertikalt avstånd ovanför sidans sektioner */
+section {
+    margin-top: var(--space-very-large);
+}
+
+
+/* ========================================
+   Responsiv layout
+   ======================================== */
+
+/* Surfplatta – innehållet upptar 80 % av sidbredden */
+@media (min-width: 48rem) {
+    :root {
+        --page-padding: 10%;
+    }
+}
+
+/* Desktop – innehållet upptar 60 % av sidbredden */
+@media (min-width: 75rem) {
+    :root {
+        --page-padding: 20%;
+    }
 }

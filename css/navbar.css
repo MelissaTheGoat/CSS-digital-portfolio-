@@ -1,28 +1,66 @@
+/* ========================================
+   Navigationsfält
+   ======================================== */
+
+/* Avgränsning mellan navigationsfält och sidinnehåll */
 .navbar {
-    border-bottom: 1px solid var(--color-secondary);   
+    border-bottom: 1px solid var(--color-secondary);
 }
 
+/* Centrerad navigationsmeny med radbrytning */
 .navbar__menu {
-    width: 65%;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
+    gap: var(--space-medium);
+
+    margin: 0;
+    padding-block: var(--space-small);
 
     list-style: none;
-    display: flex;
-    align-items: center;
-
-    gap: var(--space-large);
-    padding: var(--space-small);
-    margin: 0 auto;
 }
+
+/* Företagsnamn på en separat rad ovanför navigationslänkarna */
+.navbar__item:first-child {
+    flex-basis: 100%;
+
+    text-align: center;
+}
+
+/* Navigationslänkar med ärvd textfärg */
 .navbar__link {
-    text-decoration: none;
     color: inherit;
+    text-decoration: none;
 }
 
+/* Typografi för företagsnamnet */
 .navbar__item-brand {
     font-size: 2rem;
     font-weight: bold;
 }
 
-.navbar__item:first-child {
-    margin-right: auto;
+.navbar__link:hover {
+    color: var(--color-primary);
+}
+
+
+/* ========================================
+   Responsiv layout
+   ======================================== */
+
+/* Desktop – företagsnamn till vänster och navigationslänkar till höger */
+@media (min-width: 52rem) {
+    .navbar__menu {
+        flex-wrap: nowrap;
+        justify-content: flex-start;
+        gap: var(--space-large);
+    }
+
+    .navbar__item:first-child {
+        flex-basis: auto;
+        margin-right: auto;
+
+        text-align: left;
+    }
 }
